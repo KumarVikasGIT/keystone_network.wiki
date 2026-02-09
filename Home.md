@@ -2,7 +2,7 @@
 
 > The most developer-friendly networking library for Flutter
 
-[![pub package](https://img.shields.io/pub/v/Keystone_Network.svg)](https://pub.dev/packages/Keystone_Network)
+[![pub package](https://img.shields.io/pub/v/keystone_network.svg)](https://pub.dev/packages/keystone_network)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![style: very good analysis](https://img.shields.io/badge/style-very_good_analysis-B22C89.svg)](https://pub.dev/packages/very_good_analysis)
 
@@ -76,9 +76,9 @@ Ready to boost your productivity? Head over to [Getting Started](Getting-Started
 
 ## 💬 Community & Support
 
-- 📦 [pub.dev package](https://pub.dev/packages/Keystone_Network)
-- 🐛 [Issue tracker](https://github.com/your-username/Keystone_Network/issues)
-- 💡 [Discussions](https://github.com/your-username/Keystone_Network/discussions)
+- 📦 [pub.dev package](https://pub.dev/packages/keystone_network)
+- 🐛 [Issue tracker](https://github.com/your-username/keystone_network/issues)
+- 💡 [Discussions](https://github.com/your-username/keystone_network/discussions)
 - 📧 [Email support](mailto:kumarvikas18813@gmail.com)
 
 ## 📄 License
