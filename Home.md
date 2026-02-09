@@ -1,12 +1,12 @@
-# 🚀 Network Kit
+# 🚀 Keystone Network
 
 > The most developer-friendly networking library for Flutter
 
-[![pub package](https://img.shields.io/pub/v/network_kit.svg)](https://pub.dev/packages/network_kit)
+[![pub package](https://img.shields.io/pub/v/Keystone_Network.svg)](https://pub.dev/packages/Keystone_Network)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![style: very good analysis](https://img.shields.io/badge/style-very_good_analysis-B22C89.svg)](https://pub.dev/packages/very_good_analysis)
 
-**Network Kit** is a production-ready networking library built on Dio that eliminates boilerplate and provides type-safe API state management, automatic error handling, and powerful features like token refresh, retry logic, and request logging.
+**Keystone Network** is a production-ready networking library built on Dio that eliminates boilerplate and provides type-safe API state management, automatic error handling, and powerful features like token refresh, retry logic, and request logging.
 
 ## ✨ Key Features
 
@@ -22,12 +22,12 @@
 ## 🎬 Quick Example
 ```dart
 // 1. Initialize once
-NetworkKit.initialize(
+KeystoneNetwork.initialize(
   baseUrl: 'https://api.example.com',
   interceptors: [
     AuthInterceptor(
       tokenManager: myTokenManager,
-      dioProvider: NetworkKit.dioProvider,
+      dioProvider: KeystoneNetwork.dioProvider,
     ),
     LoggingInterceptor(),
   ],
@@ -35,7 +35,7 @@ NetworkKit.initialize(
 
 // 2. Make requests
 final result = await ApiExecutor.execute<User, dynamic>(
-  request: () => NetworkKit.dio.get('/user/me'),
+  request: () => KeystoneNetwork.dio.get('/user/me'),
   parser: (json) => User.fromJson(json),
 );
 
@@ -59,9 +59,9 @@ result.when(
 | [Examples](Examples) | Real-world code examples |
 | [Advanced Guides](Advanced) | Advanced patterns and techniques |
 
-## 🆚 Why Network Kit?
+## 🆚 Why Keystone Network?
 
-| Feature | Vanilla Dio | Other Libraries | Network Kit |
+| Feature | Vanilla Dio | Other Libraries | Keystone Network |
 |---------|-------------|-----------------|-------------|
 | Type-safe state | ❌ | ⚠️ Partial | ✅ Full |
 | Auto token refresh | ❌ | ⚠️ Manual | ✅ Built-in |
@@ -76,10 +76,10 @@ Ready to boost your productivity? Head over to [Getting Started](Getting-Started
 
 ## 💬 Community & Support
 
-- 📦 [pub.dev package](https://pub.dev/packages/network_kit)
-- 🐛 [Issue tracker](https://github.com/your-username/network_kit/issues)
-- 💡 [Discussions](https://github.com/your-username/network_kit/discussions)
-- 📧 [Email support](mailto:support@example.com)
+- 📦 [pub.dev package](https://pub.dev/packages/Keystone_Network)
+- 🐛 [Issue tracker](https://github.com/your-username/Keystone_Network/issues)
+- 💡 [Discussions](https://github.com/your-username/Keystone_Network/discussions)
+- 📧 [Email support](mailto:kumarvikas18813@gmail.com)
 
 ## 📄 License
 
