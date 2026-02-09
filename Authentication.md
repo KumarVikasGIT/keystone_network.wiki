@@ -4,13 +4,13 @@ Complete guide to implementing authentication with Keystone Network.
 
 ## 📋 Table of Contents
 
-- [[TokenManager Interface](https://claude.ai/chat/d236d438-76e7-435b-9e07-a0c4839fa61c#tokenmanager-interface)](#tokenmanager-interface)
-- [[Basic Authentication Setup](https://claude.ai/chat/d236d438-76e7-435b-9e07-a0c4839fa61c#basic-authentication-setup)](#basic-authentication-setup)
-- [[AuthInterceptor Configuration](https://claude.ai/chat/d236d438-76e7-435b-9e07-a0c4839fa61c#authinterceptor-configuration)](#authinterceptor-configuration)
-- [[Token Refresh Logic](https://claude.ai/chat/d236d438-76e7-435b-9e07-a0c4839fa61c#token-refresh-logic)](#token-refresh-logic)
-- [[Common Patterns](https://claude.ai/chat/d236d438-76e7-435b-9e07-a0c4839fa61c#common-patterns)](#common-patterns)
-- [[Best Practices](https://claude.ai/chat/d236d438-76e7-435b-9e07-a0c4839fa61c#best-practices)](#best-practices)
-- [[Troubleshooting](https://claude.ai/chat/d236d438-76e7-435b-9e07-a0c4839fa61c#troubleshooting)](#troubleshooting)
+- [TokenManager Interface](#tokenmanager-interface)
+- [Basic Authentication Setup](#basic-authentication-setup)
+- [AuthInterceptor Configuration](#authinterceptor-configuration)
+- [Token Refresh Logic](#token-refresh-logic)
+- [Common Patterns](#common-patterns)
+- [Best Practices](#best-practices)
+- [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -831,4 +831,4 @@ void main() {
 
 ---
 
-**Next:** [[Error Handling Guide →](https://claude.ai/chat/Error-Handling)](Error-Handling)
+**Next:** [Error Handling Guide →](Error-Handling)
